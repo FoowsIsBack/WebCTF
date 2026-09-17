@@ -1,0 +1,58 @@
+/* Shesh nice one bro! */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+}
+
+.container{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.container h1{
+    text-align: center;
+}
+
+.container p{
+    margin-top: 20px;
+    color:  white;
+}
+
+.key{
+    padding: 5px;
+    background-color: black;
+    margin-top: 10px;
+    color: black;
+    font-style: italic;
+}
+
+.key::selection{
+    color: white;
+}
+
+h2{
+    margin-top: 20px;
+    color: white;
+}
+
+h1::selection{
+    background: rgb(245, 245, 245);
+}
+
+p::selection, h2::selection{
+    background: rgb(245, 245, 245);
+    color: black;
+}

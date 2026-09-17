@@ -1,0 +1,42 @@
+/* HAHAHAHA INSPECT ELEMENT PA OH */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+}
+
+.clicker{
+    margin-top: 10px;
+    text-align: center;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: large;
+    cursor: pointer;
+    background-color: rgb(95, 51, 148);
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+
+button:active{
+    opacity: 0.8;
+}
+
+button:hover{
+    background-color: rgb(74, 39, 116);
+}
