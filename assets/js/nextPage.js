@@ -5,5 +5,9 @@ function goBack(){
 }
 
 function backtoLogin(){
-    window.location.href = "index.html"
+    window.location.href = "index.html";
+}
+
+function goTest(){
+    window.location.href = "/challenges.php";
 }
