@@ -171,16 +171,12 @@ footer p{
         width: 40px;
     }
 
-    .brand h2{
-        font-size: 18px;
-    }
-
     ul{
         gap: 15px;
     }
 
     ul a{
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .main_container{
@@ -224,12 +220,8 @@ footer p{
         padding: 10px 15px;
     }
 
-    .brand img{
-        width: 35px;
-    }
-
     .brand h2{
-        font-size: 16px;
+        font-size: 20px;
     }
 
     ul{
@@ -237,7 +229,7 @@ footer p{
     }
 
     ul a{
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .main_container{
