@@ -158,7 +158,13 @@ input[type=text]:focus{
     border: 1px solid gray;
 }
 
-.cat_listing1{
+.cat_listing{
+    background: white;
+    color: rgb(20,20,20);
+    border: 1px solid rgb(20,20,20);
+}
+
+.cat_listing.active{
     background: rgb(20,20,20);
     color: white;
 }
@@ -197,6 +203,13 @@ input[type=text]:focus{
 .easy{
     background-color: rgb(210, 240, 215);
     color: rgb(40, 120, 50);
+    padding: 3px 8px;
+    border-radius: 5px;
+}
+
+.medium{
+    background-color: rgb(255, 238, 200);
+    color: rgb(170, 120, 20);
     padding: 3px 8px;
     border-radius: 5px;
 }
