@@ -1,15 +1,255 @@
-*{
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-body{
+.container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding: 10px 30px;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand img{
+    width: 50px;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+ul a{
+    text-decoration: none;
+    color: black;
+    font-size: larger;
+    font-weight: 700;
+}
+
+ul a[href="challenges.php"]{
+    color: green;
+}
+
+a:hover{
+    color: green;
+}
+
+.starting{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 80px;
+    padding: 0 35px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border-bottom: 1px solid rgb(222, 220, 220);
+}
+
+.starting1 h1{
+    margin: 0;
+    font-size: 4rem;
+}
+
+.starting1 p{
+    font-size: larger;
+    margin-top: 10px;
+    font-style: italic;
+    color: rgb(70,70,70);
+}
+
+.scoreBoard{
+    display: flex;
+    gap: 50px;
+}
+
+.solveLabs, .totalScore{
+    text-align: center;
+    border: 1px solid rgb(60,60,60);
+    border-radius: 5px;
+    width: 100px;
+    padding: 10px;
+}
+
+.solveLabs p, .totalScore p{
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgb(70,70,70);
+    font-family: 'Courier New', monospace;
+}
+
+.scoreBoard .record{
+    font-family: 'Courier New', monospace;
+    margin: 15px 0 0;
+    color: green;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.tasks{
+    margin-top: 30px;
+    margin-left: 90px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.searchTasks{
+    margin-right: 50px;
+}
+
+.listTasks{
+    display: flex;
+    gap: 20px;
+}
+
+button{
+    cursor: pointer;
+    font-size: large;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    color: rgb(70,70,70);
+    border: 1px solid rgb(222, 220, 220);
+}
+
+button:hover{
+    border: 1px solid gray;
+}
+
+input[type=text]{
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid rgb(222, 220, 220);
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: white;
+    background-image: url("/assets/image/search.png"); 
+    background-position: 10px center;
+    background-repeat: no-repeat;
+    background-size: 18px 18px;
+    padding: 12px 20px 12px 40px;
+    border-radius: 10px;
+    outline: none;
+}
+
+input[type=text]:focus{
+    border: 1px solid gray;
+}
+
+.cat_listing1{
+    background: rgb(20,20,20);
+    color: white;
+}
+
+.challenges_card{
     display: flex;
     justify-content: center;
+    gap: 30px;
+    padding: 0 40px;
+}
+
+.challenges_card1, .challenges_card2, .challenges_card3{
+    padding: 10px 25px;
+    margin-top: 40px;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 500px;
+    min-height: 120px;
+    color: rgb(70,70,70);
+    font-size: 16px;
+    line-height: 1.5;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+.challenges_card h3{
+    color: black;
+}
+
+.category{
+    display: flex;
+    font-size: small;
+    justify-content: space-between;
+    font-family: 'Courier New', monospace;
+}
+
+.easy{
+    background-color: rgb(210, 240, 215);
+    color: rgb(40, 120, 50);
+    padding: 3px 8px;
+    border-radius: 5px;
+}
+
+.card_starting{
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Courier New', monospace;
+}
+
+.card_starting p{
+    color: black;
+    font-weight: bold;
+}
+
+.card_starting button{
+    font-family: 'Courier New', monospace;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 5px 14px;
+    border: 1px solid rgb(222,220,220);
+    border-radius: 6px;
+    font-weight: 500;
+    color: rgb(70,70,70);
+    transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+.card_starting button:hover{
+    background-color: rgb(76,175,80);
+    border-color: rgb(76,175,80);
+    color: white;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
     align-items: center;
-    min-height: 100vh;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: rgb(245, 245, 245);
-    padding: 20px;
+    border-top: 1px solid rgb(60,60,60);
+    padding: 30px;
+    margin-top: auto;
+    color: rgb(70,70,70);
+    font-size: 14px;
+}
+
+footer p{
+    margin: 0;
+}
+
+.status{
+    font-weight: 600;
+}
+
+.status_circle{
+    color: rgb(43,204,15);
+    animation: blink 1s infinite;
 }
