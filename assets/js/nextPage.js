@@ -15,3 +15,7 @@ function goTest(){
 function test1(){
     window.location.href = "/challenge1/stage1.php";
 }
+
+function start1(){
+    window.open("/challenge1/index.php", "_blank");
+}
