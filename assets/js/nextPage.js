@@ -11,3 +11,7 @@ function backtoLogin(){
 function goTest(){
     window.location.href = "/challenges.php";
 }
+
+function test1(){
+    window.location.href = "/challenge1/";
+}
