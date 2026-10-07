@@ -13,5 +13,5 @@ function goTest(){
 }
 
 function test1(){
-    window.location.href = "/challenge1/";
+    window.location.href = "/challenge1/stage1.php";
 }
