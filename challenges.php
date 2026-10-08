@@ -26,7 +26,7 @@
                 <h1>Challenges</h1>
                 <p>Test your hacking skills, exploit vulnerabilities on target labs, and submit flags.</p>
             </div>
-            <div class="scoreBoard">
+            <!-- <div class="scoreBoard">
                 <div class="solveLabs">
                     <p>SOLVED LABS</p>
                     <p class="record">0 / 3</p>
@@ -35,7 +35,7 @@
                     <p>TOTAL SCORE</p>
                     <p class="record">0 PTS</p>
                 </div>
-            </div>
+            </div> -->
         </div>
         <div class="tasks">
             <div class="listTasks">
@@ -61,8 +61,8 @@
                     <p>Something is hidden inside this strange-looking string. It may seem random at first, but there is a pattern waiting to be discovered. Investigate the data, uncover how it was encoded, and recover the hidden flag.</p>
                 </div>
                 <div class="card_starting">
-                    <p>100 PTS</p>
-                    <button>Coming Soon »</button>
+                    <p>> > > ></p>
+                    <button id="soonOpen">Coming Soon »</button>
                 </div>
             </div>
             <div class="challenges_card3" data-category="Vulnerability Research">
@@ -75,8 +75,8 @@
                     <p>The web application appears secure at first glance, but some information has been accidentally left exposed. Investigate the application, discover what was overlooked, and use the information to uncover the hidden flag.</p>
                 </div>
                 <div class="card_starting">
-                    <p>100 PTS</p>
-                    <button>Coming Soon »</button>
+                    <p>> > > ></p>
+                    <button id="soonOpen">Coming Soon »</button>
                 </div>
             </div>
             <div class="challenges_card1" data-category="Pentesting">
@@ -86,24 +86,24 @@
                 </div>
                 <div class="card_description">
                     <h3>Password Cracking</h3>
-                    <p>Put the login security to the test. Use password-cracking techniques and a wordlist to identify weak credentials and gain access to the target account.</p>
+                    <p>Put the login security to the test. Use password-cracking techniques and a wordlist to identify weak credentials, exploit the vulnerable login, gain access to the target account, and uncover the hidden flag within the application.</p>
                 </div>
-                <div class="card_starting">
-                    <p>100 PTS</p>
-                    <button>Start Lab »</button>
+                <div class="card_starting1">
+                    <p>> > > ></p>
+                    <button onclick="test1()">Start Lab »</button>
                 </div>
             </div>
         </div>
-
         <footer>
             <p>© 2026 WebCTF</p>
             <span class="status">
-                <span class="status_circle">•</span> System Online
+                <span class="status_circle">•</span> Online
             </span>
         </footer>
     </div>
 
     <script src="/assets/js/challenges.js"></script>
+    <script src="/assets/js/nextPage.js"></script>
     
 </body>
 </html>
