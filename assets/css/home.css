@@ -14,6 +14,7 @@ body{
 }
 
 .nav{
+    font-family: 'Courier New', monospace;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -138,6 +139,7 @@ button:active{
 }
 
 footer{
+    font-family: 'Courier New', monospace;
     display: flex;
     justify-content: space-between;
     align-items: center;
