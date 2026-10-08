@@ -24,7 +24,7 @@
         <footer>
             <p>© 2026 WebCTF</p>
             <span class="status">
-                <span class="status_circle">•</span> System Online
+                <span class="status_circle">•</span> Online
             </span>
         </footer>
     </div>
