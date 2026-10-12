@@ -135,12 +135,7 @@ a:hover{
 }
 
 .listTasks button:hover{
-    background: rgb(20,20,20);
-    color: white;
-}
-
-.listTasks button:active{
-    opacity: 0.9;
+    border: 1px solid gray;
 }
 
 input[type=text]{
