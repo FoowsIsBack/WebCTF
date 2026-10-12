@@ -89,6 +89,26 @@ hr{
     cursor: pointer;
 }
 
+.feedback-message{
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.feedback-message.success{
+    background-color: rgb(212, 237, 218);
+    color: rgb(21, 87, 36);               
+    border: 1px solid rgb(195, 230, 203); 
+}
+
+.feedback-message.error{
+    background-color: rgb(248, 215, 218);
+    color: rgb(114, 28, 36);              
+    border: 1px solid rgb(245, 198, 203); 
+}
+
 @media (max-width: 480px){
 
     body{
