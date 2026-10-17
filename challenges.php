@@ -58,7 +58,7 @@
                 </div>
                 <div class="card_description">
                     <h3>Hidden Encoding</h3>
-                    <p>Something is hidden inside this strange-looking string. It may seem random at first, but there is a pattern waiting to be discovered. Investigate the data, uncover how it was encoded, and recover the hidden flag.</p>
+                    <p>Something is hidden inside this strange looking string. It may seem random at first, but there is a pattern waiting to be discovered. Investigate the data, uncover how it was encoded, and recover the hidden flag.</p>
                 </div>
                 <div class="card_starting">
                     <p>> > > ></p>
