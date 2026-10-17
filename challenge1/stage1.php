@@ -54,6 +54,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <input type="text" name="flag" placeholder="WebCTF{enter_your_flag_here}" required>
                 <div class="submitFlag">
                     <button type="submit">SUBMIT FLAG</button>
+                    <br>
+                    <div class="backer">
+                        <a href="/challenges.php">Back?</a>                
+                    </div>                    
                 </div>
             </form>
         </div>
