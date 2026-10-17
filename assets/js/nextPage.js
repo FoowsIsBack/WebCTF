@@ -19,3 +19,7 @@ function test1(){
 function start1(){
     window.open("/challenge1/index.php", "_blank");
 }
+
+function test2(){
+    window.location.href = "/challenge2/stage2.php";
+}
