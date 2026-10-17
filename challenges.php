@@ -60,9 +60,9 @@
                     <h3>Hidden Encoding</h3>
                     <p>Something is hidden inside this strange looking string. It may seem random at first, but there is a pattern waiting to be discovered. Investigate the data, uncover how it was encoded, and recover the hidden flag.</p>
                 </div>
-                <div class="card_starting">
+                <div class="card_starting1">
                     <p>> > > ></p>
-                    <button id="soonOpen">Coming Soon »</button>
+                    <button onclick="test2()">Start Lab »</button>
                 </div>
             </div>
             <div class="challenges_card3" data-category="Vulnerability Research">
