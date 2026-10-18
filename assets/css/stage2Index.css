@@ -10,9 +10,12 @@ body{
 
 .container{
     border: 1px solid black;
-    padding: 15px;
-    border-radius: 5px;
-    width: 30%;
+    padding: 20px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 450px;
+    box-sizing: border-box;
+    background-color: white;
 }
 
 .file_info{
@@ -85,4 +88,36 @@ body{
 .download_btn:focus-visible{
     outline: 2px solid rgb(22, 163, 74);
     outline-offset: 3px;
+}
+
+@media (max-width: 480px){
+
+    body{
+        padding: 12px;
+    }
+
+    .container{
+        padding: 15px;
+    }
+
+    .file_info{
+        flex-wrap: wrap; 
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .file_status{
+        width: 100%;
+        text-align: left;
+        margin-top: 4px;
+    }
+
+    .container > p{
+        font-size: 14px;
+    }
+
+    .download_btn{
+        padding: 14px;
+        font-size: 15px;
+    }
 }
