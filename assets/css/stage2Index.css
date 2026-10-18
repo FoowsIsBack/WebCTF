@@ -1,0 +1,88 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+}
+
+.container{
+    border: 1px solid black;
+    padding: 15px;
+    border-radius: 5px;
+    width: 30%;
+}
+
+.file_info{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 8px;
+    background: rgb(241, 233, 233);
+}
+
+.file_icon{
+    font-size: 28px;
+}
+
+.file_info div{
+    flex: 1;
+}
+
+.file_info strong{
+    color: rgb(17, 24, 39);
+    font-size: 15px;
+}
+
+.file_info p{
+    margin: 5px 0 0;
+    color: rgb(107, 114, 128);
+    font-size: 13px;
+}
+
+.file_status{
+    color: rgb(22, 163, 74);
+    font-size: 12px;
+}
+
+.container > p{
+    margin: 16px 0;
+    color: rgb(107, 114, 128);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.downloader{
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.download_btn{
+    display: block;
+    padding: 11px;
+    border-radius: 6px;
+    background: rgb(22, 163, 74);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.download_btn:active{
+    opacity: 0.8;
+}
+
+.download_btn:hover{
+    background: rgb(21, 128, 61);
+}
+
+.download_btn:focus-visible{
+    outline: 2px solid rgb(22, 163, 74);
+    outline-offset: 3px;
+}
