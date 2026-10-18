@@ -7,3 +7,164 @@ body{
     background-color: rgb(245, 245, 245);
     padding: 20px;
 }
+
+
+.container{
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 25px;
+    background: white;
+}
+
+.container h1, .container p{
+    text-align: center;
+}
+
+.secondp{
+    margin-top: -10px;
+}
+
+.container p{
+    font-size: 16px;
+}
+
+.starting, .submitFlag{
+    margin-top: 30px;
+    text-align: center;
+}
+
+.starting button{
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    background-color: rgb(240, 28, 28);
+    color: white;
+}
+
+hr{
+    margin-top: 30px;
+    border: 1px solid black;
+}
+
+.starting button:active, .submitFlag button:active{
+    opacity: 0.8;
+}
+
+.flag{
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+.flag input{
+    width: 85%;
+    padding: 10px;
+    margin-top: -15px;
+    font-size: 16px;
+    outline: none;
+    border: none;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.flag input:focus{
+    border: 1px solid rgb(76,175,80);
+}
+
+.flag input::placeholder{
+    font-size: 16px;
+}
+
+.submitFlag button{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    background-color: rgb(76,175,80);
+    color: black;
+    cursor: pointer;
+}
+
+.feedback-message{
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.feedback-message.success{
+    background-color: rgb(212, 237, 218);
+    color: rgb(21, 87, 36);               
+    border: 1px solid rgb(195, 230, 203); 
+}
+
+.feedback-message.error{
+    background-color: rgb(248, 215, 218);
+    color: rgb(114, 28, 36);              
+    border: 1px solid rgb(245, 198, 203); 
+}
+
+.backer{
+    margin-top: 20px;
+}
+
+.backer a{
+    color: red;
+    text-decoration: none;
+}
+
+@media (max-width: 480px){
+
+    body{
+        padding: 15px;
+    }
+
+    .container{
+        padding: 20px;
+    }
+
+    .container h1{
+        font-size: 25px;
+    }
+
+    .container p{
+        font-size: 14px;
+    }
+
+    .flag{
+        margin-top: 25px;
+    }
+
+    .flag input{
+        font-size: 15px;
+    }
+
+    .submitFlag button, .starting button{
+        width: 100%;
+    }
+}
+
+@media (max-width: 320px){
+
+    body{
+        padding: 10px;
+    }
+
+    .container{
+        padding: 15px;
+    }
+
+    .container h1{
+        font-size: 22px;
+    }
+
+    .container p{
+        font-size: 13px;
+    }
+}
