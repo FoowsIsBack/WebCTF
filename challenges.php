@@ -18,7 +18,7 @@
             <ul>
                 <li><a href="index.php">Home</a></li>
                 <li><a href="challenges.php">Challenges</a></li>
-                <li><a href="about.php">About</a></li>
+                <!-- <li><a href="about.php">About</a></li> -->
             </ul>
         </div>
         <div class="starting">
